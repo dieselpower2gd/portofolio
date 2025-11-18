@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portofolio Galang</title>
+    <link href="b8b40105-0ad5-4148-8f06-0358481033a4.jpg" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #22223b;
+            --accent: #4a4e69;
+            --highlight: #9a8c98;
+            --bg: #f2e9e4;
+            --white: #fff;
+        }
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background: var(--bg);
+            color: var(--primary);
+        }
+        header {
+            background: var(--primary);
+            color: var(--white);
+            padding: 40px 0 60px 0;
+            text-align: center;
+            box-shadow: 0 4px 24px rgba(34,34,59,0.1);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.8rem;
+            letter-spacing: 2px;
+        }
+        header p {
+            margin: 16px 0 0 0;
+            font-size: 1.2rem;
+            color: var(--highlight);
+        }
+        nav {
+            margin-top: 30px;
+        }
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: 700;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: var(--highlight);
+        }
+        .container {
+            max-width: 900px;
+            margin: -40px auto 0 auto;
+            background: var(--white);
+            border-radius: 18px;
+            box-shadow: 0 8px 32px rgba(34,34,59,0.08);
+            padding: 40px 32px 48px 32px;
+            position: relative;
+            z-index: 1;
+        }
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--accent);
+            margin-bottom: 18px;
+            box-shadow: 0 2px 12px rgba(74,78,105,0.12);
+        }
+        h2 {
+            color: var(--accent);
+            margin-top: 0;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+            margin-top: 32px;
+        }
+        .project-card {
+            background: var(--bg);
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 2px 12px rgba(74,78,105,0.06);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .project-card:hover {
+            transform: translateY(-6px) scale(1.03);
+            box-shadow: 0 8px 24px rgba(74,78,105,0.13);
+        }
+        .project-card h3 {
+            margin-top: 0;
+            color: var(--primary);
+        }
+        .project-card p {
+            color: var(--accent);
+            font-size: 1rem;
+        }
+        .contact {
+            margin-top: 40px;
+            text-align: center;
+        }
+        .contact a {
+            display: inline-block;
+            margin: 0 10px;
+            color: var(--accent);
+            font-size: 1.4rem;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+        .contact a:hover {
+            color: var(--highlight);
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 24px 8px 32px 8px;
+            }
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Galang Akhlaq Islami</h1>
+        <p>Web Developer &amp; UI Designer</p>
+        <nav>
+            <a href="#about">Tentang</a>
+            <a href="#projects">Projek</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+    </header>
+    <div class="container">
+        <section id="about" style="text-align:center;">
+            <img src="b8b40105-0ad5-4148-8f06-0358481033a4.jpg" alt="Galang Akhlaq Islami" class="profile-img">
+            <h2>Tentang Saya</h2>
+            <p>
+                <span class="moving-text">Saya adalah seorang web developer yang berfokus pada pembuatan website modern, responsif, dan elegan.</span>
+                Saya juga memiliki minat dalam desain antarmuka pengguna yang menarik dan mudah digunakan.
+            </p>
+        </section>
+        <section id="projects">
+            <h2>Projek Pilihan</h2>
+            <div class="projects">
+                <div class="project-card">
+                    <h3>Website Portfolio</h3>
+                    <p>Website portofolio pribadi dengan desain minimalis dan interaktif menggunakan HTML, CSS, dan JavaScript.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Landing Page Startup</h3>
+                    <p>Landing page untuk startup teknologi dengan animasi smooth dan layout responsif.</p>
+                </div>
+                <div class="project-card">
+                    <h3>UI Dashboard Admin</h3>
+                    <p>Dashboard admin dengan fitur statistik real-time dan tampilan yang user-friendly.</p>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="contact">
+            <h2>Kontak</h2>
+            <a href="email:galangggislami10@email.com" title="Email">&#9993;</a>
+            <a href="https://instagram.com/galang.ai17" target="_blank" title="Instagram">&#128100;</a>
+            <a href="https://github.com/dieselpower2gd" target="_blank" title="GitHub">&#128187;</a>
+        </section>
+    </div>
+</body>
+</html>
+<script>
+function animateText(selector, text, speed = 80) {
+    const el = document.querySelector(selector);
+    if (!el) return;
+    el.textContent = "";
+    let i = 0;
+    function type() {
+        if (i < text.length) {
+            el.textContent += text.charAt(i);
+            i++;
+            setTimeout(type, speed);
+        }
+    }
+    type();
+}
+
+document.addEventListener("DOMContentLoaded", function() {
+    // Halaman konten
+    const pages = {
+        about: `
+            <section id="about" style="text-align:center;">
+                <img src="b8b40105-0ad5-4148-8f06-0358481033a4.jpg" alt="Galang Akhlaq Islami" class="profile-img">
+                <h2 class="animated-h2"></h2>
+                <p>
+                    Saya adalah seorang web developer yang berfokus pada pembuatan website modern, responsif, dan elegan.
+                    Saya juga memiliki minat dalam desain antarmuka pengguna yang menarik dan mudah digunakan.
+                </p>
+            </section>
+        `,
+        projects: `
+            <section id="projects">
+                <h2>Projek Pilihan</h2>
+                <div class="projects">
+                    <div class="project-card">
+                        <h3>Website Portfolio</h3>
+                        <p>Website portofolio pribadi dengan desain minimalis dan interaktif menggunakan HTML, CSS, dan JavaScript.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Landing Page Startup</h3>
+                        <p>Landing page untuk startup teknologi dengan animasi smooth dan layout responsif.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>UI Dashboard Admin</h3>
+                        <p>Dashboard admin dengan fitur statistik real-time dan tampilan yang user-friendly.</p>
+                    </div>
+                </div>
+            </section>
+        `,
+        contact: `
+            <section id="contact" class="contact">
+                <h2>Kontak</h2>
+                <a href="email:galangggislami10@email.com" title="Email">&#9993;</a>
+                <a href="https://instagram.com/galang.ai17" target="_blank" title="Instagram">&#128100;</a>
+                <a href="https://github.com/dieselpower2gd" target="_blank" title="GitHub">&#128187;</a>
+            </section>
+        `
+    };
+
+    // Container utama
+    const container = document.querySelector('.container');
+
+    // Fungsi untuk menampilkan halaman
+    function showPage(page) {
+        container.innerHTML = pages[page] || pages.about;
+        if (page === "about" || (!page && window.location.hash === "")) {
+            animateText(".animated-h2", "Tentang Saya", 90);
+        }
+    }
+
+    // Event listener untuk navigasi
+    document.querySelectorAll('nav a').forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const page = this.getAttribute('href').replace('#', '');
+            showPage(page);
+            window.location.hash = page;
+        });
+    });
+
+    // Load halaman sesuai hash
+    const hash = window.location.hash.replace('#', '');
+    showPage(hash || 'about');
+});
+</script>
+
+
